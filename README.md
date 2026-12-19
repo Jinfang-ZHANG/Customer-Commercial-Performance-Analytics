@@ -6,6 +6,10 @@
 
 Following my e-commerce analytics project, I wanted to explore customer and sales performance from a B2B perspective using Power BI.
 
+## Dashboard
+
+![Power BI dashboard](dashboard.jpg)
+
 ## Data and Approach
 
 The project uses a simulated CRM dataset containing 8,800 sales opportunities and four source tables: accounts, products, sales pipeline and sales teams.
